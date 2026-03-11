@@ -1,0 +1,811 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Talking Pint — Science in a Bar · Manipal</title>
+<meta name="description" content="Science lectures held in Manipal's best bars. Real experts. No gatekeeping. No syllabus. Just ideas worth talking about — over a drink. Founded by Riana & Sanika.">
+<meta name="keywords" content="The Talking Pint, TTP, science lecture, Manipal, Riana, Sanika, Atul Bhat, Look at the Stars, bar event">
+<meta name="author" content="The Talking Pint">
+<meta property="og:title" content="The Talking Pint — Science in a Bar · Manipal">
+<meta property="og:description" content="Science lectures in Manipal's best bars. Real experts. No gatekeeping. No syllabus.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://saurabhaadeshmukh.github.io/the-talking-pint">
+<meta property="og:site_name" content="The Talking Pint">
+<meta property="og:image" content="https://saurabhaadeshmukh.github.io/the-talking-pint/ttp-og-image.jpg">
+<meta property="og:image:width" content="1080">
+<meta property="og:image:height" content="1080">
+<meta property="og:image:alt" content="The Talking Pint — Science in a Bar, Manipal">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="The Talking Pint">
+<meta name="twitter:description" content="Science lectures in Manipal's best bars. No gatekeeping. No syllabus.">
+<meta name="twitter:image" content="https://saurabhaadeshmukh.github.io/the-talking-pint/ttp-og-image.jpg">
+<link rel="canonical" href="https://saurabhaadeshmukh.github.io/the-talking-pint">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,700;1,9..144,300;1,9..144,700&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root {
+  --cream:#FFF8EE; --cream-d:#F2E8D5; --cream-dd:#E8D9C0;
+  --navy:#1A1A3E; --navy-l:#252550;
+  --purple:#5C3FA3; --purple-d:#3D2570;
+  --orange:#F4722B; --orange-d:#C85A1E;
+  --yellow:#F5C518; --yellow-d:#C8A200;
+  --pink:#E91E8C; --green:#2ECC71;
+  --text:rgba(26,26,62,1); --text-m:rgba(26,26,62,0.55); --text-l:rgba(26,26,62,0.3);
+  --border:rgba(26,26,62,0.1); --border-d:rgba(26,26,62,0.22);
+  --fd:'Bebas Neue',sans-serif; --fs:'Fraunces',serif;
+  --fb:'DM Sans',sans-serif; --fm:'Space Mono',monospace;
+}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;font-size:16px}
+body{font-family:var(--fb);background:var(--cream);color:var(--text);overflow-x:hidden;-webkit-font-smoothing:antialiased}
+body::before{content:'';position:fixed;inset:0;z-index:9998;pointer-events:none;opacity:.03;
+background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 512 512' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='g'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.75' numOctaves='4' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23g)'/%3E%3C/svg%3E");
+background-size:256px}
+
+
+
+/* SCROLLBAR */
+::-webkit-scrollbar{width:5px}
+::-webkit-scrollbar-track{background:var(--cream-d)}
+::-webkit-scrollbar-thumb{background:var(--purple);border-radius:3px}
+
+/* UTILS */
+.wrap{max-width:1240px;margin:0 auto;padding:0 2.5rem}
+.label{font-family:var(--fm);font-size:.68rem;letter-spacing:.22em;text-transform:uppercase;color:var(--orange);display:flex;align-items:center;gap:.8rem;margin-bottom:1.2rem}
+.label::before{content:'';display:block;width:32px;height:2px;background:var(--orange);flex-shrink:0}
+.s-title{font-family:var(--fd);font-size:clamp(3rem,7vw,6.5rem);line-height:.92;letter-spacing:.02em;color:var(--navy)}
+.s-title .a{color:var(--orange)}
+.s-title .p{color:var(--purple)}
+.s-title .o{-webkit-text-stroke:2px var(--navy);color:transparent}
+
+/* REVEAL */
+.rv{opacity:0;transform:translateY(28px);transition:opacity .75s cubic-bezier(.16,1,.3,1),transform .75s cubic-bezier(.16,1,.3,1)}
+.rv.on{opacity:1;transform:none}
+.rv.d1{transition-delay:.1s}.rv.d2{transition-delay:.2s}.rv.d3{transition-delay:.3s}.rv.d4{transition-delay:.4s}
+
+/* NAV */
+nav{position:fixed;top:0;left:0;right:0;z-index:500;display:flex;align-items:center;justify-content:space-between;padding:1.4rem 3rem;transition:all .4s cubic-bezier(.16,1,.3,1)}
+nav.sc{background:var(--navy);padding:.9rem 3rem;box-shadow:0 4px 32px rgba(26,26,62,.18)}
+.nlogo{font-family:var(--fd);font-size:1.6rem;letter-spacing:.06em;color:var(--cream);text-decoration:none}
+.nlogo .dot{color:var(--orange)}
+.nlinks{display:flex;gap:2.5rem;list-style:none}
+.nlinks a{font-family:var(--fm);font-size:.72rem;letter-spacing:.15em;text-transform:uppercase;color:rgba(255,248,238,.65);text-decoration:none;transition:color .2s;position:relative}
+.nlinks a::after{content:'';position:absolute;bottom:-3px;left:0;right:0;height:1px;background:var(--yellow);transform:scaleX(0);transform-origin:left;transition:transform .25s}
+.nlinks a:hover{color:var(--yellow)}.nlinks a:hover::after{transform:scaleX(1)}
+.ncta{font-family:var(--fd);font-size:1.05rem;letter-spacing:.08em;background:var(--orange);color:var(--cream);padding:.55rem 1.6rem;text-decoration:none;border-bottom:3px solid var(--orange-d);transition:all .2s;cursor:none}
+.ncta:hover{transform:translateY(-2px);background:var(--yellow);color:var(--navy);border-bottom-color:var(--yellow-d)}
+.hbg{display:none;flex-direction:column;gap:6px;background:none;border:none;padding:4px}
+.hbg span{display:block;width:24px;height:2px;background:var(--cream);transition:all .3s}
+.mob{display:none;position:fixed;inset:0;background:var(--navy);z-index:450;flex-direction:column;align-items:center;justify-content:center;gap:2rem}
+.mob.open{display:flex}
+.mob a{font-family:var(--fd);font-size:clamp(3rem,10vw,5.5rem);letter-spacing:.06em;color:var(--cream);text-decoration:none;transition:color .2s,transform .2s}
+.mob a:hover{color:var(--orange);transform:translateX(8px)}
+.mob-x{position:absolute;top:1.8rem;right:2rem;font-family:var(--fm);font-size:.75rem;letter-spacing:.2em;text-transform:uppercase;color:rgba(255,248,238,.5);background:none;border:none;transition:color .2s}
+.mob-x:hover{color:var(--orange)}
+
+/* HERO */
+.hero{min-height:100vh;background:var(--navy);position:relative;overflow:hidden;display:grid;grid-template-columns:1fr 1fr;align-items:center;padding:9rem 3rem 8rem;gap:3rem}
+.hblob{position:absolute;border-radius:50%;pointer-events:none}
+.hb1{width:700px;height:700px;background:radial-gradient(circle,rgba(92,63,163,.28) 0%,transparent 68%);top:-200px;right:-150px;animation:d1 10s ease-in-out infinite}
+.hb2{width:450px;height:450px;background:radial-gradient(circle,rgba(244,114,43,.18) 0%,transparent 68%);bottom:-100px;left:-100px;animation:d2 13s ease-in-out infinite}
+.hb3{width:300px;height:300px;background:radial-gradient(circle,rgba(245,197,24,.12) 0%,transparent 68%);top:45%;left:35%;animation:d3 16s ease-in-out infinite}
+@keyframes d1{0%,100%{transform:translate(0,0) rotate(0deg)}50%{transform:translate(-40px,30px) rotate(8deg)}}
+@keyframes d2{0%,100%{transform:translate(0,0)}50%{transform:translate(30px,-25px)}}
+@keyframes d3{0%,100%{transform:translate(0,0)}33%{transform:translate(20px,20px)}66%{transform:translate(-15px,10px)}}
+.hero::after{display:none}
+.hl{position:relative;z-index:2}
+.hbadge{display:none}
+.bdot{display:none}
+@keyframes pulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.4;transform:scale(.7)}}
+@keyframes sD{from{opacity:0;transform:translateY(-20px)}to{opacity:1;transform:translateY(0)}}
+@keyframes sU{from{opacity:0;transform:translateY(30px)}to{opacity:1;transform:translateY(0)}}
+.hh1{font-family:var(--fd);font-size:clamp(5.5rem,12vw,13rem);line-height:.88;letter-spacing:.01em;margin-bottom:2.5rem;animation:sU .8s ease .15s both}
+.hh1 .lc{color:#FFFFFF;display:block}
+.hh1 .lo{display:block;color:#FFFFFF}
+.hh1 .lor{color:var(--orange);display:block}
+.hh1 .lm{color:rgba(255,248,238,.25);display:block}
+.hsub{font-family:var(--fb);font-size:clamp(1.1rem,2vw,1.55rem);font-style:normal;font-weight:300;color:rgba(255,248,238,.7);line-height:1.75;max-width:420px;margin-bottom:2.5rem;animation:sU .8s ease .3s both}
+.hsub strong{color:var(--yellow);font-weight:700;font-style:normal}
+.hctas{display:flex;gap:1rem;flex-wrap:wrap;animation:sU .8s ease .45s both}
+.btn-p{font-family:var(--fd);font-size:1.25rem;letter-spacing:.08em;background:var(--orange);color:var(--cream);padding:.75rem 2.2rem;text-decoration:none;border-bottom:4px solid var(--orange-d);transition:all .22s;display:inline-block;cursor:none}
+.btn-p:hover{transform:translateY(-3px);background:var(--yellow);color:var(--navy);border-bottom-color:var(--yellow-d)}
+.btn-o{font-family:var(--fd);font-size:1.25rem;letter-spacing:.08em;background:transparent;color:var(--cream);padding:.75rem 2.2rem;text-decoration:none;border:2px solid rgba(255,248,238,.28);transition:all .22s;display:inline-block;cursor:none}
+.btn-o:hover{border-color:var(--cream);background:rgba(255,248,238,.08)}
+.hr{position:relative;z-index:2;animation:sU .8s ease .35s both}
+.hside{display:flex;flex-direction:column;gap:0}
+.hside-cta{padding:0;display:flex;flex-direction:column;gap:1.2rem}
+.hside-nudge{font-family:var(--fm);font-size:.7rem;letter-spacing:.12em;text-transform:uppercase;color:rgba(255,248,238,.4);margin-top:.4rem}
+.hside-nudge strong{color:var(--yellow)}
+.hecard{background:var(--cream);border-top:5px solid var(--orange);padding:2.5rem;position:relative;box-shadow:12px 12px 0 rgba(26,26,62,.25)}
+.hecard::before{content:'NEXT UP';position:absolute;top:-1px;right:2rem;font-family:var(--fm);font-size:.6rem;letter-spacing:.25em;background:var(--orange);color:var(--cream);padding:.25rem .7rem}
+.henum{display:none}
+.ecnum{display:none}
+.etag-s{font-family:var(--fm);font-size:.62rem;letter-spacing:.2em;text-transform:uppercase;color:var(--orange);margin-bottom:.75rem;display:block}
+.etitle-s{font-family:var(--fd);font-size:clamp(2rem,4vw,3.2rem);line-height:1;color:var(--navy);margin-bottom:.4rem}
+.esub-s{font-family:var(--fb);font-size:.95rem;font-style:normal;color:var(--text-m);margin-bottom:1.8rem;line-height:1.5}
+.emeta-s{display:flex;flex-direction:column;gap:.55rem;margin-bottom:2rem}
+.emr{display:flex;align-items:center;gap:.75rem;font-size:.88rem;color:var(--text-m)}
+.emr strong{color:var(--text);font-weight:500}
+.etrow{display:flex;align-items:center;gap:.75rem;margin-bottom:1.8rem}
+.tchip{font-family:var(--fm);font-size:.62rem;letter-spacing:.15em;text-transform:uppercase;padding:.3rem .75rem;border:1px solid}
+.tchip.eb{border-color:var(--orange);color:var(--orange)}
+.tchip.rg{border-color:var(--border-d);color:var(--text-m)}
+
+/* TICKER */
+.ticker{background:var(--purple);padding:.95rem 0;overflow:hidden}
+.ttrack{display:flex;white-space:nowrap;animation:tick 32s linear infinite}
+.ticker:hover .ttrack{animation-play-state:paused}
+.ti{font-family:var(--fm);font-size:.72rem;letter-spacing:.22em;text-transform:uppercase;color:rgba(255,248,238,.7);padding:0 2.5rem;flex-shrink:0}
+.ts{color:var(--yellow)}
+@keyframes tick{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+
+/* STATS */
+.stats{background:var(--cream-d);border-top:1px solid var(--border);border-bottom:1px solid var(--border)}
+.sgrid{display:grid;grid-template-columns:repeat(4,1fr);max-width:1240px;margin:0 auto}
+.si{padding:3rem 2rem;text-align:center;border-right:1px solid var(--border);transition:background .3s}
+.si:last-child{border-right:none}
+.si:hover{background:var(--cream-dd)}
+.sn{font-family:var(--fd);font-size:clamp(3rem,5.5vw,5.5rem);color:var(--purple);line-height:1;display:block}
+.sl{font-family:var(--fm);font-size:.65rem;letter-spacing:.18em;text-transform:uppercase;color:var(--text-m);margin-top:.5rem;display:block}
+
+/* ABOUT */
+.about{padding:8rem 0;background:var(--cream)}
+.agrid{display:grid;grid-template-columns:1fr 1.1fr;gap:7rem;align-items:start;margin-top:4rem}
+.aquote{font-family:var(--fs);font-size:clamp(1.5rem,2.8vw,2.2rem);font-style:italic;font-weight:300;line-height:1.55;color:var(--navy);padding-left:1.8rem;border-left:4px solid var(--orange);margin-bottom:2.5rem}
+.ap{font-size:1.02rem;line-height:1.95;color:var(--text-m);margin-bottom:1.4rem}
+.ap strong{color:var(--text);font-weight:500}
+.apills{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:2rem}
+.pill{font-family:var(--fm);font-size:.65rem;letter-spacing:.12em;text-transform:uppercase;padding:.4rem 1rem;border:1px solid var(--border-d);color:var(--text-m);transition:all .25s;cursor:default}
+.pill:hover{border-color:var(--orange);color:var(--orange);background:rgba(244,114,43,.06)}
+.afeats{display:flex;flex-direction:column}
+.fr{display:flex;gap:1.5rem;align-items:flex-start;padding:1.8rem 1.5rem;border-bottom:1px solid var(--border);transition:all .25s;cursor:default}
+.fr:first-child{border-top:1px solid var(--border)}
+.fr:hover{background:rgba(244,114,43,.05);transform:translateX(6px);border-left:3px solid var(--orange);padding-left:calc(1.5rem - 3px)}
+.ficon{width:48px;height:48px;flex-shrink:0;background:rgba(92,63,163,.08);border:1px solid rgba(92,63,163,.15);display:flex;align-items:center;justify-content:center;font-size:1.4rem;transition:background .25s}
+.fr:hover .ficon{background:rgba(244,114,43,.1);border-color:rgba(244,114,43,.2)}
+.ft h3{font-family:var(--fd);font-size:1.3rem;letter-spacing:.04em;color:var(--navy);margin-bottom:.4rem}
+.ft p{font-size:.9rem;color:var(--text-m);line-height:1.65}
+
+/* EVENTS */
+.events{padding:8rem 0;background:var(--navy);position:relative;margin-top:0}
+.events::before{content:'';position:absolute;top:0;left:0;right:0;height:4px;background:var(--orange);pointer-events:none}
+.events .label{color:var(--yellow)}.events .label::before{background:var(--yellow)}
+.events .s-title{color:var(--cream)}.events .s-title .a{color:var(--yellow)}
+.egrid{display:grid;grid-template-columns:1fr 1fr;gap:2rem;margin-top:4rem}
+.ecard{background:rgba(255,248,238,.05);border:1px solid rgba(255,248,238,.1);padding:3rem;position:relative;overflow:hidden;transition:all .35s}
+.ecard.feat{border-color:rgba(244,114,43,.4);background:rgba(244,114,43,.06)}
+.ecard:hover{transform:translateY(-5px);border-color:rgba(244,114,43,.6);box-shadow:0 20px 50px rgba(0,0,0,.3)}
+
+.ectop{display:flex;align-items:center;gap:.75rem;margin-bottom:1.5rem}
+.etag{font-family:var(--fm);font-size:.62rem;letter-spacing:.2em;text-transform:uppercase;color:rgba(255,248,238,.5);border:1px solid rgba(255,248,238,.15);padding:.25rem .7rem}
+.etag.nx{background:var(--orange);color:var(--cream);border-color:var(--orange)}
+.ldot{width:7px;height:7px;border-radius:50%;background:var(--green);box-shadow:0 0 8px var(--green);animation:pulse 1.8s infinite;margin-left:auto}
+.ectitle{font-family:var(--fd);font-size:clamp(2rem,4vw,3.2rem);line-height:.95;color:var(--cream);margin-bottom:.5rem}
+.ectitle em{font-style:normal;color:var(--orange)}
+.ecsub{font-family:var(--fs);font-size:.92rem;font-style:italic;color:rgba(255,248,238,.5);margin-bottom:2rem;line-height:1.55}
+.ecmeta{display:flex;flex-direction:column;gap:.6rem;margin-bottom:2rem}
+.emr2{display:flex;align-items:center;gap:.8rem;font-size:.88rem;color:rgba(255,248,238,.6)}
+.emr2 strong{color:var(--cream);font-weight:500}
+.ectix{display:flex;gap:.6rem;flex-wrap:wrap;margin-bottom:2rem}
+.et{font-family:var(--fm);font-size:.6rem;letter-spacing:.15em;text-transform:uppercase;padding:.3rem .75rem;border:1px solid}
+.et.eb{border-color:var(--yellow);color:var(--yellow)}
+.et.rg{border-color:rgba(255,248,238,.2);color:rgba(255,248,238,.4)}
+.ecbtn{display:block;text-align:center;font-family:var(--fd);font-size:1.15rem;letter-spacing:.08em;padding:.8rem 1.5rem;text-decoration:none;transition:all .25s;cursor:none}
+.ecbtn.pr{background:var(--orange);color:var(--cream);border-bottom:4px solid var(--orange-d)}
+.ecbtn.pr:hover{transform:translateY(-2px);background:var(--yellow);color:var(--navy);border-bottom-color:var(--yellow-d)}
+.ecbtn.sc{border:1px solid rgba(255,248,238,.2);color:rgba(255,248,238,.7)}
+.ecbtn.sc:hover{border-color:var(--orange);color:var(--orange)}
+
+/* HOW */
+.how{padding:8rem 0;background:var(--cream-d)}
+.hgrid{display:grid;grid-template-columns:repeat(4,1fr);border:1px solid var(--border-d);margin-top:4rem}
+.hstep{padding:3rem 2rem;border-right:1px solid var(--border);position:relative;transition:background .3s;overflow:hidden}
+.hstep:last-child{border-right:none}
+.hstep::before{content:'';position:absolute;top:0;left:0;right:0;height:3px;background:var(--orange);transform:scaleX(0);transform-origin:left;transition:transform .35s}
+.hstep:hover{background:rgba(244,114,43,.04)}.hstep:hover::before{transform:scaleX(1)}
+.hnum{font-family:var(--fm);font-size:.62rem;letter-spacing:.2em;text-transform:uppercase;color:var(--orange);margin-bottom:1.5rem;display:block}
+.hemi{font-size:2.5rem;display:block;margin-bottom:1rem}
+.htitle{font-family:var(--fd);font-size:1.5rem;letter-spacing:.04em;color:var(--navy);margin-bottom:.6rem}
+.hdesc{font-size:.88rem;color:var(--text-m);line-height:1.7}
+
+/* ARCHIVE */
+.archive{padding:8rem 0;background:var(--cream)}
+.tl{position:relative;margin-top:4rem;padding-left:4rem}
+.tl::before{content:'';position:absolute;left:.75rem;top:.5rem;bottom:0;width:2px;background:linear-gradient(to bottom,var(--orange),var(--purple),rgba(92,63,163,.1))}
+.tli{position:relative;display:grid;grid-template-columns:100px 1fr;gap:3rem;align-items:start;margin-bottom:3.5rem;padding-bottom:3.5rem;border-bottom:1px solid var(--border)}
+.tli:last-child{border-bottom:none;margin-bottom:0;padding-bottom:0}
+.tldot{position:absolute;left:-3.55rem;top:.3rem;width:14px;height:14px;border-radius:50%;background:var(--cream);border:2.5px solid var(--border-d);transition:all .3s}
+.tli:hover .tldot{border-color:var(--orange);background:var(--orange);box-shadow:0 0 12px rgba(244,114,43,.4)}
+.tli.cur .tldot{background:var(--orange);border-color:var(--orange);box-shadow:0 0 0 4px rgba(244,114,43,.2);animation:rp 2s ease-in-out infinite}
+@keyframes rp{0%,100%{box-shadow:0 0 0 4px rgba(244,114,43,.2)}50%{box-shadow:0 0 0 8px rgba(244,114,43,.05)}}
+.tlnum{font-family:var(--fd);font-size:4.5rem;line-height:1;color:rgba(26,26,62,.1);transition:color .3s;align-self:center}
+.tli:hover .tlnum{color:rgba(244,114,43,.25)}
+.tli.cur .tlnum{color:rgba(244,114,43,.35)}
+.tlst{font-family:var(--fm);font-size:.6rem;letter-spacing:.2em;text-transform:uppercase;display:inline-block;margin-bottom:.6rem;padding:.2rem .65rem;border:1px solid}
+.tlst.done{border-color:var(--border-d);color:var(--text-l)}
+.tlst.next{border-color:var(--orange);color:var(--orange);background:rgba(244,114,43,.06)}
+.tltitle{font-family:var(--fd);font-size:clamp(1.8rem,3vw,2.5rem);letter-spacing:.03em;color:var(--navy);margin-bottom:.4rem;line-height:1}
+.tlspk{font-size:.9rem;color:var(--purple);font-family:var(--fs);font-style:italic;margin-bottom:.4rem}
+.tldate{font-family:var(--fm);font-size:.65rem;letter-spacing:.12em;color:var(--text-l);text-transform:uppercase}
+
+/* SPEAKERS */
+.spk{padding:8rem 0;background:var(--navy);position:relative}
+.spk::before{content:'';position:absolute;top:0;left:0;right:0;height:4px;background:var(--orange);pointer-events:none}
+.spk .label{color:var(--yellow)}.spk .label::before{background:var(--yellow)}
+.spk .s-title{color:var(--cream)}.spk .s-title .a{color:var(--yellow)}
+.spkgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.5rem;margin-top:4rem}
+.sc2{background:rgba(255,248,238,.04);border:1px solid rgba(255,248,238,.1);padding:2.5rem 1.8rem;text-align:center;position:relative;overflow:hidden;transition:all .35s}
+.sc2::after{content:'';position:absolute;left:0;top:0;bottom:0;width:3px;background:var(--orange);transform:scaleY(0);transform-origin:top;transition:transform .35s}
+.sc2:hover{transform:translateY(-6px);border-color:rgba(255,248,238,.2);background:rgba(255,248,238,.07)}.sc2:hover::after{transform:scaleY(1)}
+.sav{width:74px;height:74px;border-radius:50%;display:flex;align-items:center;justify-content:center;margin:0 auto 1.3rem;font-family:var(--fd);font-size:1.5rem;letter-spacing:.05em;color:var(--navy)}
+.sname{font-family:var(--fb);font-size:1rem;font-weight:500;letter-spacing:.01em;color:var(--cream);margin-bottom:.4rem}
+.stalk{font-family:var(--fb);font-size:.85rem;font-style:normal;color:rgba(255,248,238,.5);margin-bottom:.8rem;line-height:1.5}
+.slec{font-family:var(--fm);font-size:.6rem;letter-spacing:.18em;text-transform:uppercase;color:var(--orange)}
+.snudge{margin-top:3rem;padding:2rem 2.5rem;border:1px solid rgba(255,248,238,.12);display:flex;align-items:center;justify-content:space-between;gap:2rem;flex-wrap:wrap}
+.snudge p{font-family:var(--fb);font-size:1rem;font-style:normal;color:rgba(255,248,238,.6)}
+
+/* TESTIMONIALS */
+.testi{padding:8rem 0;background:var(--cream-d)}
+.tgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem;margin-top:4rem}
+.tc{background:var(--cream);border:1px solid var(--border);padding:2.5rem 2rem;position:relative;overflow:hidden;transition:all .3s}
+.tc:hover{transform:translateY(-4px);border-color:var(--border-d);box-shadow:6px 6px 0 rgba(26,26,62,.08)}
+.bq{font-family:var(--fd);font-size:6rem;line-height:1;color:rgba(92,63,163,.08);position:absolute;top:.5rem;left:1.2rem;pointer-events:none}
+.ttxt{font-family:var(--fs);font-size:1.05rem;font-style:italic;font-weight:300;line-height:1.75;color:var(--navy);margin-bottom:1.8rem;position:relative;z-index:1}
+.tstars{display:flex;gap:3px;margin-bottom:1rem}
+.tstars span{color:var(--yellow);font-size:.9rem}
+.tby{font-family:var(--fm);font-size:.62rem;letter-spacing:.12em;text-transform:uppercase;color:var(--text-l)}
+.tby strong{color:var(--purple);display:block;font-size:.7rem;margin-bottom:.3rem}
+
+/* INSTAGRAM */
+.insta{padding:8rem 0;background:var(--purple);text-align:center;position:relative;overflow:hidden}
+.insta::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse at center,rgba(245,197,24,.12) 0%,transparent 65%);pointer-events:none}
+.ih{font-family:var(--fd);font-size:clamp(3.5rem,9vw,9rem);line-height:.9;color:var(--cream);text-decoration:none;display:block;margin:1.5rem 0;transition:all .3s;position:relative;z-index:1;cursor:none}
+.ih .hi{color:var(--yellow)}
+.ih:hover{color:var(--yellow);text-shadow:0 0 60px rgba(245,197,24,.3)}
+.isub{font-family:var(--fb);font-size:1.05rem;font-style:normal;font-weight:300;color:rgba(255,248,238,.7);max-width:450px;margin:0 auto 3rem;line-height:1.7;position:relative;z-index:1}
+.itiles{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;max-width:500px;margin:0 auto 3rem;position:relative;z-index:1}
+.itile{width:88px;height:88px;background:rgba(255,248,238,.08);border:1px solid rgba(255,248,238,.12);display:flex;align-items:center;justify-content:center;font-size:2rem;transition:all .25s;cursor:default}
+.itile:hover{background:rgba(245,197,24,.2);border-color:rgba(245,197,24,.3);transform:scale(1.05) rotate(-3deg)}
+.icta{display:inline-flex;align-items:center;gap:.7rem;font-family:var(--fd);font-size:1.3rem;letter-spacing:.06em;color:var(--navy);background:var(--yellow);padding:.85rem 2.5rem;text-decoration:none;border-bottom:4px solid var(--yellow-d);transition:all .25s;position:relative;z-index:1}
+.icta:hover{transform:translateY(-3px);background:var(--cream);border-bottom-color:var(--border-d)}
+
+/* NEWSLETTER */
+.nl{padding:8rem 0;background:var(--cream);border-top:1px solid var(--border)}
+.nlgrid{display:grid;grid-template-columns:1fr 1fr;gap:6rem;align-items:center}
+.nltitle{font-family:var(--fd);font-size:clamp(2.5rem,5vw,5rem);line-height:.92;color:var(--navy);margin-bottom:1rem}
+.nldesc{font-size:1rem;color:var(--text-m);line-height:1.85}
+.nlrow{display:flex}
+.nlinput{flex:1;padding:1rem 1.2rem;border:2px solid var(--border-d);border-right:none;background:var(--cream);font-family:var(--fb);font-size:.95rem;color:var(--text);outline:none;transition:border-color .2s}
+.nlinput::placeholder{color:var(--text-l)}
+.nlinput:focus{border-color:var(--purple)}
+.nlbtn{font-family:var(--fd);font-size:1.1rem;letter-spacing:.08em;background:var(--navy);color:var(--cream);padding:1rem 1.8rem;border:2px solid var(--navy);border-left:none;transition:all .25s;white-space:nowrap;flex-shrink:0}
+.nlbtn:hover{background:var(--orange);border-color:var(--orange)}
+.nlmicro{font-family:var(--fm);font-size:.62rem;letter-spacing:.15em;text-transform:uppercase;color:var(--text-l);margin-top:1rem}
+
+/* FOOTER */
+footer{background:var(--navy);padding:5rem 0 2rem;border-top:4px solid var(--orange)}
+.fgrid{display:grid;grid-template-columns:2fr 1fr 1fr;gap:5rem;padding-bottom:4rem;border-bottom:1px solid rgba(255,248,238,.08);margin-bottom:2rem}
+.flogo{font-family:var(--fd);font-size:2rem;letter-spacing:.06em;color:var(--cream);text-decoration:none;display:inline-block;margin-bottom:1rem}
+.flogo .dot{color:var(--orange)}
+.ftag{font-family:var(--fb);font-size:1.05rem;font-style:normal;font-weight:300;color:#FFFFFF;line-height:1.8;max-width:340px}
+.fcol h4{font-family:var(--fm);font-size:.65rem;letter-spacing:.22em;text-transform:uppercase;color:rgba(255,248,238,.3);margin-bottom:1.5rem}
+.fcol ul{list-style:none;display:flex;flex-direction:column;gap:.9rem}
+.fcol a{font-size:.9rem;color:rgba(255,248,238,.6);text-decoration:none;transition:color .2s}
+.fcol a:hover{color:var(--orange)}
+.fbot{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:.5rem}
+.fcr{font-family:var(--fm);font-size:.62rem;letter-spacing:.1em;text-transform:uppercase;color:rgba(255,248,238,.22)}
+.fcr span{color:rgba(255,248,238,.4)}
+
+/* CHAT */
+.ctrig{position:fixed;bottom:2rem;right:2rem;z-index:800;display:flex;align-items:center;gap:.7rem;background:var(--navy);color:var(--cream);border:2px solid var(--orange);padding:.75rem 1.3rem;font-family:var(--fm);font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;transition:all .25s;box-shadow:4px 4px 0 var(--orange)}
+.ctrig:hover{background:var(--orange);transform:translateY(-2px);box-shadow:6px 6px 0 var(--orange-d)}
+.cping{width:10px;height:10px;border-radius:50%;background:var(--orange);flex-shrink:0;position:relative}
+.cping::after{content:'';position:absolute;inset:-4px;border:2px solid var(--orange);border-radius:50%;opacity:0;animation:rip 1.8s ease-out infinite}
+@keyframes rip{0%{transform:scale(.5);opacity:1}100%{transform:scale(2.2);opacity:0}}
+.ccur{animation:blink .9s step-start infinite}
+@keyframes blink{0%,100%{opacity:1}50%{opacity:0}}
+.cwin{position:fixed;bottom:6.5rem;right:2rem;width:360px;height:500px;background:var(--cream);border:2px solid var(--navy);box-shadow:8px 8px 0 rgba(26,26,62,.15);display:flex;flex-direction:column;z-index:800;transform:scale(.95) translateY(10px);opacity:0;pointer-events:none;transition:all .25s cubic-bezier(.34,1.56,.64,1)}
+.cwin.open{transform:scale(1) translateY(0);opacity:1;pointer-events:all}
+.chdr{display:flex;align-items:center;gap:.9rem;padding:1rem 1.2rem;background:var(--navy);border-bottom:2px solid var(--orange);flex-shrink:0}
+.chav{width:36px;height:36px;background:var(--orange);display:flex;align-items:center;justify-content:center;font-size:1.1rem;flex-shrink:0}
+.chname{font-family:var(--fd);font-size:1.1rem;letter-spacing:.06em;color:var(--cream)}
+.chstat{font-family:var(--fm);font-size:.58rem;letter-spacing:.1em;text-transform:uppercase;color:var(--green);margin-top:1px}
+.chx{margin-left:auto;background:none;border:none;color:rgba(255,248,238,.5);font-size:1.1rem;transition:color .2s;font-family:var(--fb)}
+.chx:hover{color:var(--cream)}
+.chexp{background:none;border:none;color:rgba(255,248,238,.4);font-size:1rem;transition:color .2s;margin-left:auto;padding:0 .5rem;font-family:var(--fb)}
+.chexp:hover{color:var(--yellow)}
+.cwin.expanded{height:720px;width:420px}
+@media(max-width:768px){.cwin.expanded{width:calc(100vw - 2rem);height:80vh}}
+.chx:hover{color:var(--orange)}
+.cmsgs{flex:1;overflow-y:auto;padding:1rem;display:flex;flex-direction:column;gap:.75rem;background:var(--cream)}
+.cmsgs::-webkit-scrollbar{width:3px}
+.cmsgs::-webkit-scrollbar-thumb{background:var(--border-d)}
+.msg{display:flex;flex-direction:column}
+.msg.bot{align-self:flex-start;max-width:88%}.msg.usr{align-self:flex-end;max-width:88%}
+.mfrom{font-family:var(--fm);font-size:.55rem;letter-spacing:.15em;text-transform:uppercase;margin-bottom:.3rem}
+.msg.bot .mfrom{color:var(--orange)}.msg.usr .mfrom{color:var(--purple);text-align:right}
+.mbbl{font-family:var(--fb);font-size:.85rem;line-height:1.6;padding:.75rem 1rem}
+.msg.bot .mbbl{background:var(--cream-d);border:1px solid var(--border);border-radius:0 8px 8px 8px;color:var(--navy)}
+.msg.usr .mbbl{background:var(--navy);color:var(--cream);border-radius:8px 0 8px 8px}
+.mtime{font-family:var(--fm);font-size:.52rem;letter-spacing:.08em;color:var(--text-l);margin-top:.3rem}
+.msg.usr .mtime{text-align:right}
+.tind{display:flex;gap:5px;align-items:center;padding:.25rem 0}
+.tind span{width:7px;height:7px;border-radius:50%;background:var(--orange);display:block;animation:bnc .9s infinite}
+.tind span:nth-child(2){animation-delay:.2s}.tind span:nth-child(3){animation-delay:.4s}
+@keyframes bnc{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+.qra{padding:.6rem 1rem;display:flex;flex-wrap:wrap;gap:.5rem;border-top:1px solid var(--border);background:var(--cream)}
+.qr{font-family:var(--fm);font-size:.62rem;letter-spacing:.08em;border:1px solid var(--border-d);color:var(--text-m);padding:.3rem .7rem;transition:all .2s;background:transparent}
+.qr:hover{border-color:var(--orange);color:var(--orange);background:rgba(244,114,43,.05)}
+.rwarn{font-family:var(--fm);font-size:.62rem;letter-spacing:.08em;color:var(--pink);padding:0 1rem .4rem;display:none}
+.rwarn.show{display:block}
+.cinrow{display:flex;border-top:2px solid var(--navy);flex-shrink:0}
+.cinput{flex:1;padding:.85rem 1rem;border:none;outline:none;background:var(--cream);font-family:var(--fb);font-size:.85rem;color:var(--navy);caret-color:var(--orange);resize:none;max-height:80px}
+.cinput::placeholder{color:var(--text-l)}
+.csend{width:48px;background:var(--navy);border:none;color:var(--cream);font-size:1.1rem;transition:background .2s;flex-shrink:0;border-left:2px solid var(--navy)}
+.csend:hover{background:var(--orange)}.csend:disabled{opacity:.4;cursor:not-allowed}
+.cdisc{padding:.5rem 1rem;font-family:var(--fm);font-size:.52rem;letter-spacing:.08em;color:var(--text-l);text-align:center;border-top:1px solid var(--border);background:var(--cream-d)}
+
+/* RESPONSIVE */
+@media(max-width:1100px){
+  .hero{grid-template-columns:1fr;padding:8rem 2rem 7rem}
+  .hr{max-width:480px}
+  .agrid{grid-template-columns:1fr;gap:4rem}
+  .egrid{grid-template-columns:1fr}
+  .hgrid{grid-template-columns:repeat(2,1fr)}
+  .spkgrid{grid-template-columns:repeat(2,1fr)}
+  .tgrid{grid-template-columns:1fr}
+  .nlgrid{grid-template-columns:1fr;gap:3rem}
+  .fgrid{grid-template-columns:1fr 1fr;gap:3rem}
+  .sgrid{grid-template-columns:repeat(2,1fr)}
+}
+@media(max-width:768px){
+  nav{padding:1rem 1.5rem}nav.sc{padding:.75rem 1.5rem}
+  .nlinks,.ncta{display:none}.hbg{display:flex}
+  .wrap{padding:0 1.2rem}
+  .tl{padding-left:1.5rem}
+  .tli{grid-template-columns:48px 1fr;gap:1rem}
+  .tlnum{font-size:2.5rem}
+  .fgrid{grid-template-columns:1fr;gap:2.5rem}
+  .snudge{flex-direction:column;align-items:flex-start;gap:1.2rem}
+  .cwin{width:calc(100vw - 2rem);right:1rem;bottom:1rem}
+  .ctrig{bottom:1rem;right:1rem}
+  .hctas{flex-direction:column;align-items:flex-start}
+  .nlrow{flex-direction:column}
+  .nlinput{border-right:2px solid var(--border-d)}
+  .nlbtn{border-left:2px solid var(--navy)}
+  .sgrid{grid-template-columns:repeat(2,1fr)}
+  .hgrid{grid-template-columns:1fr}
+  .about{padding:5rem 0}
+  .events{padding:5rem 0}
+  .how{padding:5rem 0}
+  .archive{padding:5rem 0}
+  .spk{padding:5rem 0}
+  .testi{padding:5rem 0}
+  .nl{padding:5rem 0}
+  footer{padding:3.5rem 0 2rem}
+}
+@media(max-width:480px){
+  .spkgrid{grid-template-columns:1fr 1fr}
+  .hh1{font-size:clamp(4rem,18vw,7rem)}
+  .fbot{flex-direction:column;align-items:flex-start}
+  .sgrid{grid-template-columns:1fr 1fr}
+  .hside-cta{gap:.8rem}
+  .btn-p,.btn-o{font-size:1rem;padding:.65rem 1.5rem}
+}
+</style>
+</head>
+<body>
+
+
+<!-- MOBILE OVERLAY -->
+<div class="mob" id="mobNav">
+  <button class="mob-x" onclick="closeMob()">✕ close</button>
+  <a href="#about" onclick="closeMob()">About</a>
+  <a href="#events" onclick="closeMob()">Events</a>
+  <a href="#archive" onclick="closeMob()">Archive</a>
+  <a href="#speakers" onclick="closeMob()">Speakers</a>
+</div>
+
+<!-- NAV -->
+<nav id="nav">
+  <a href="#top" class="nlogo">The Talking Pint<span class="dot">.</span></a>
+  <ul class="nlinks">
+    <li><a href="#about">About</a></li>
+    <li><a href="#events">Events</a></li>
+    <li><a href="#archive">Archive</a></li>
+    <li><a href="#speakers">Speakers</a></li>
+  </ul>
+  <a href="https://instagram.com/thetalkingpint" target="_blank" rel="noopener" class="ncta">Get Tickets</a>
+  <button class="hbg" onclick="openMob()" aria-label="Open menu">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<!-- HERO -->
+<section class="hero" id="top">
+  <div class="hblob hb1"></div><div class="hblob hb2"></div><div class="hblob hb3"></div>
+  <div class="hl">
+    <div class="hbadge"><div class="bdot"></div>Manipal, Karnataka — Live Now</div>
+    <h1 class="hh1">
+      <span class="lc">Science.</span>
+      <span class="lor">Bar.</span>
+      <span class="lo">Manipal.</span>
+    </h1>
+    <p class="hsub">Manipal's only science lecture series — held in a bar.<br><strong>Real experts.</strong> No gatekeeping. No syllabus.<br>Just ideas worth talking about — over a drink.</p>
+  </div>
+  <div class="hr">
+    <div class="hside">
+      <div class="hside-cta rv">
+        <a href="#events" class="btn-p">See What's On →</a>
+        <a href="#about" class="btn-o">What is TTP?</a>
+        <p class="hside-nudge">Next up: <strong>Look at the Stars ✨</strong> · 14 Mar</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TICKER -->
+<div class="ticker" aria-hidden="true">
+  <div class="ttrack">
+    <span class="ti">Singled Out <span class="ts">·</span></span>
+    <span class="ti">Acting Out <span class="ts">·</span></span>
+    <span class="ti">Paw and Order 🐾 <span class="ts">·</span></span>
+    <span class="ti">Look at the Stars ✨ <span class="ts">·</span></span>
+    <span class="ti">Too Interesting for a Syllabus <span class="ts">·</span></span>
+    <span class="ti">Science in a Bar 🍺 <span class="ts">·</span></span>
+    <span class="ti">Stay Curious · Stay Thirsty <span class="ts">·</span></span>
+    <span class="ti">Singled Out <span class="ts">·</span></span>
+    <span class="ti">Acting Out <span class="ts">·</span></span>
+    <span class="ti">Paw and Order 🐾 <span class="ts">·</span></span>
+    <span class="ti">Look at the Stars ✨ <span class="ts">·</span></span>
+    <span class="ti">Too Interesting for a Syllabus <span class="ts">·</span></span>
+    <span class="ti">Science in a Bar 🍺 <span class="ts">·</span></span>
+    <span class="ti">Stay Curious · Stay Thirsty <span class="ts">·</span></span>
+  </div>
+</div>
+
+<!-- STATS -->
+<div class="stats">
+  <div class="sgrid">
+    <div class="si rv"><span class="sn">06</span><span class="sl">Lectures Hosted</span></div>
+    <div class="si rv d1"><span class="sn">45</span><span class="sl">Minutes per Talk</span></div>
+    <div class="si rv d2"><span class="sn">100+</span><span class="sl">Curious Humans</span></div>
+    <div class="si rv d3"><span class="sn">∞</span><span class="sl">Dumb Questions Welcome</span></div>
+  </div>
+</div>
+
+<!-- ABOUT -->
+<section class="about" id="about">
+  <div class="wrap">
+    <div class="label">The Concept</div>
+    <h2 class="s-title rv">Think TED Talk.<br>Now add <span class="a">Beer.</span></h2>
+    <div class="agrid">
+      <div>
+        <blockquote class="aquote rv">"Science deserves a better venue than a lecture hall."</blockquote>
+        <p class="ap rv">The Talking Pint is Manipal's only science lecture series held in a bar. Every event, a real expert — scientist, doctor, researcher — takes the mic and unpacks a topic that never made it into your textbooks.</p>
+        <p class="ap rv d1">No gatekeeping. No boring slides. Just honest, passionate storytelling about ideas that actually matter. Founded by <strong>Riana and Sanika</strong> — two people who believed the best conversations happen over a drink.</p>
+        <p class="ap rv d2">Each evening runs 45 minutes of lecture followed by 30 minutes of open Q&amp;A. The format is tight. The ideas are big. And yes, the drinks are real.</p>
+        <div class="apills rv d3">
+          <span class="pill">🔬 Science</span><span class="pill">🍺 Bars</span>
+          <span class="pill">🎙️ Real Speakers</span><span class="pill">💬 Open Q&amp;A</span>
+          <span class="pill">🧠 No Prerequisites</span><span class="pill">✨ Manipal</span>
+        </div>
+      </div>
+      <div class="afeats rv d1">
+        <div class="fr"><div class="ficon">🎙️</div><div class="ft"><h3>Expert Speakers</h3><p>Scientists, PhDs, doctors and field researchers who are genuinely excited to talk to a room full of strangers with drinks in hand.</p></div></div>
+        <div class="fr"><div class="ficon">🍺</div><div class="ft"><h3>Bar Setting</h3><p>Real conversations happen over drinks. We add a 45-min lecture, a 30-min Q&amp;A, and a night worth texting your friends about.</p></div></div>
+        <div class="fr"><div class="ficon">🧠</div><div class="ft"><h3>No Syllabus</h3><p>From astrophysics to animal rights, singlehood to star maps — no topic is too niche, too weird, or too fascinating for TTP.</p></div></div>
+        <div class="fr"><div class="ficon">💬</div><div class="ft"><h3>Open Q&amp;A</h3><p>Thirty minutes of open questions after every lecture. No hand-raising. No wrong answers, either.</p></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- EVENTS -->
+<section class="events" id="events">
+  <div class="wrap">
+    <div class="label">Upcoming</div>
+    <h2 class="s-title rv">This March<br>in <span class="a">Manipal.</span></h2>
+    <div class="egrid">
+      <div class="ecard feat rv">
+        <div class="ecnum">06</div>
+        <div class="ectop"><span class="etag nx">Lecture 06</span><span class="etag">Next Up</span><div class="ldot"></div></div>
+        <h3 class="ectitle">Look at the <em>Stars</em> ✨</h3>
+        <p class="ecsub">Reading the night sky and the secrets it holds for all of us.</p>
+        <div class="ecmeta">
+          <div class="emr2">🎙️&nbsp;<strong>Atul Bhat</strong></div>
+          <div class="emr2">📅&nbsp;<strong>Saturday, 14th March 2026</strong></div>
+          <div class="emr2">🕐&nbsp;6:00 PM – 8:00 PM</div>
+          <div class="emr2">📍&nbsp;Nocturne 555, Manipal</div>
+        </div>
+        <div class="ectix"><span class="et eb">🐦 Early Bird</span><span class="et rg">Regular</span></div>
+        <a href="https://instagram.com/thetalkingpint" target="_blank" rel="noopener" class="ecbtn pr">Reserve Your Seat →</a>
+      </div>
+      <div class="ecard rv d2">
+        <div class="ecnum">05</div>
+        <div class="ectop"><span class="etag">Lecture 05</span></div>
+        <h3 class="ectitle">Paw and <em>Order</em> 🐾</h3>
+        <p class="ecsub">Dogs, Disease and Coexistence — a conversation we've been avoiding.</p>
+        <div class="ecmeta">
+          <div class="emr2">🎙️&nbsp;<strong>Dr. Vrinda Lath</strong></div>
+          <div class="emr2">📅&nbsp;<strong>Thursday, 12th March 2026</strong></div>
+          <div class="emr2">🕐&nbsp;6:30 PM – 8:30 PM</div>
+          <div class="emr2">📍&nbsp;Froth On Top, Manipal</div>
+        </div>
+        <div class="ectix"><span class="et eb">🐦 Early Bird</span><span class="et rg">Regular</span></div>
+        <a href="https://instagram.com/thetalkingpint" target="_blank" rel="noopener" class="ecbtn sc">Reserve Your Seat →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- HOW IT WORKS -->
+<section class="how">
+  <div class="wrap">
+    <div class="label">The Format</div>
+    <h2 class="s-title rv">An Evening<br>at <span class="a" style="color:var(--pink)">TTP.</span></h2>
+    <div class="hgrid">
+      <div class="hstep rv"><span class="hnum">01 / Book</span><span class="hemi">🎟️</span><h3 class="htitle">Grab a Ticket</h3><p class="hdesc">Early bird moves fast. Snag your spot before the regular price kicks in. DM @thetalkingpint or follow the link above.</p></div>
+      <div class="hstep rv d1"><span class="hnum">02 / Arrive</span><span class="hemi">🚶</span><h3 class="htitle">Get There Early</h3><p class="hdesc">Arrive 15 minutes before. Order your drink — the lecture starts on time and you'll want to be settled in.</p></div>
+      <div class="hstep rv d2"><span class="hnum">03 / Listen</span><span class="hemi">🎙️</span><h3 class="htitle">The Lecture</h3><p class="hdesc">45 minutes. One expert. One big idea explored properly. Actually stay off your phone for this one — worth it.</p></div>
+      <div class="hstep rv d3"><span class="hnum">04 / Vibe</span><span class="hemi">💬</span><h3 class="htitle">Q&amp;A + Stay</h3><p class="hdesc">30 minutes of open Q&amp;A. No dumb questions. Then stay, order another round, and keep the conversation going.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ARCHIVE -->
+<section class="archive" id="archive">
+  <div class="wrap">
+    <div class="label">The Archive</div>
+    <h2 class="s-title rv">Six Evenings.<br>Six <span class="a">Rabbit Holes.</span></h2>
+    <div class="tl">
+      <div class="tli rv"><div class="tldot"></div><div class="tlnum">01</div><div><span class="tlst done">✓ Completed</span><h3 class="tltitle">Singled Out</h3><p class="tlspk">Dr. Ketaki Chowkhani — On staying sane in a coupled world</p><p class="tldate">2025 · Manipal</p></div></div>
+      <div class="tli rv d1"><div class="tldot"></div><div class="tlnum">02</div><div><span class="tlst done">✓ Completed</span><h3 class="tltitle">Acting Out</h3><p class="tlspk">Anusha Ravishankar — When performance becomes protest</p><p class="tldate">2025 · Manipal</p></div></div>
+      <div class="tli rv d2"><div class="tldot"></div><div class="tlnum">03</div><div><span class="tlst done">✓ Completed</span><h3 class="tltitle">TBA</h3><p class="tlspk">Details being archived</p><p class="tldate">2025 · Manipal</p></div></div>
+      <div class="tli rv d3"><div class="tldot"></div><div class="tlnum">04</div><div><span class="tlst done">✓ Completed</span><h3 class="tltitle">TBA</h3><p class="tlspk">Details being archived</p><p class="tldate">2025 · Manipal</p></div></div>
+      <div class="tli rv"><div class="tldot"></div><div class="tlnum">05</div><div><span class="tlst done">✓ Completed</span><h3 class="tltitle">Paw and Order 🐾</h3><p class="tlspk">Dr. Vrinda Lath — Dogs, Disease and Coexistence</p><p class="tldate">12 Mar 2026 · Froth On Top, Manipal</p></div></div>
+      <div class="tli cur rv d1"><div class="tldot"></div><div class="tlnum">06</div><div><span class="tlst next">↑ Next Up</span><h3 class="tltitle">Look at the Stars ✨</h3><p class="tlspk">Atul Bhat — Reading the night sky and the secrets it holds</p><p class="tldate">14 Mar 2026 · Nocturne 555, Manipal</p></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- SPEAKERS -->
+<section class="spk" id="speakers">
+  <div class="wrap">
+    <div class="label">The Voices</div>
+    <h2 class="s-title rv">Minds Behind<br>the <span class="a">Mic.</span> 🎙️</h2>
+    <div class="spkgrid">
+      <div class="sc2 rv"><div class="sav" style="background:linear-gradient(135deg,#00D9C4,#5C3FA3)">KC</div><h3 class="sname">Dr. Ketaki Chowkhani</h3><p class="stalk">"Singled Out — On staying sane in a coupled world"</p><span class="slec">Lecture 01</span></div>
+      <div class="sc2 rv d1"><div class="sav" style="background:linear-gradient(135deg,#E91E8C,#F4722B)">AR</div><h3 class="sname">Anusha Ravishankar</h3><p class="stalk">"Acting Out — When performance becomes protest"</p><span class="slec">Lecture 02</span></div>
+      <div class="sc2 rv d2"><div class="sav" style="background:linear-gradient(135deg,#5C3FA3,#B085F5)">VL</div><h3 class="sname">Dr. Vrinda Lath</h3><p class="stalk">"Paw and Order — Dogs, Disease and Coexistence"</p><span class="slec">Lecture 05</span></div>
+      <div class="sc2 rv d3"><div class="sav" style="background:linear-gradient(135deg,#F5C518,#F4722B)">AB</div><h3 class="sname">Atul Bhat</h3><p class="stalk">"Look at the Stars — Reading the night sky"</p><span class="slec">Lecture 06 · Upcoming</span></div>
+    </div>
+    <div class="snudge rv">
+      <p>Know a professor, PhD scholar or expert who deserves this stage?</p>
+      <a href="https://instagram.com/thetalkingpint" target="_blank" rel="noopener" class="btn-o" style="border-color:rgba(255,248,238,.3);color:var(--cream);">Suggest a Speaker →</a>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="testi">
+  <div class="wrap">
+    <div class="label">The Receipts</div>
+    <h2 class="s-title rv">Don't Take<br>Our <span class="a">Word</span> for It.</h2>
+    <div class="tgrid">
+      <div class="tc rv"><div class="bq">"</div><div class="tstars"><span>★</span><span>★</span><span>★</span><span>★</span><span>★</span></div><p class="ttxt">I didn't expect to spend my Friday night learning about dog diseases. I also didn't expect to love it this much. Send help, I'm becoming a science person.</p><div class="tby"><strong>— Anonymous Attendee</strong>Lecture 05 · Paw and Order</div></div>
+      <div class="tc rv d1"><div class="bq">"</div><div class="tstars"><span>★</span><span>★</span><span>★</span><span>★</span><span>★</span></div><p class="ttxt">TTP is what happens when you take the best parts of university and remove all the boring parts. The drinks help too. So does the fact that nobody's taking attendance.</p><div class="tby"><strong>— Anonymous Attendee</strong>Lecture 03 · Manipal</div></div>
+      <div class="tc rv d2"><div class="bq">"</div><div class="tstars"><span>★</span><span>★</span><span>★</span><span>★</span><span>★</span></div><p class="ttxt">Came for the talk, stayed for the conversation. Left with new friends and a new favourite topic. Genuinely didn't want the evening to end.</p><div class="tby"><strong>— Anonymous Attendee</strong>Lecture 02 · Acting Out</div></div>
+    </div>
+    <p style="text-align:center;margin-top:2rem;font-family:var(--fm);font-size:.6rem;letter-spacing:.15em;text-transform:uppercase;color:var(--text-l);">* Testimonials from real TTP attendees · Names withheld for privacy</p>
+  </div>
+</section>
+
+
+
+<!-- NEWSLETTER -->
+<section class="nl">
+  <div class="wrap">
+    <div class="nlgrid">
+      <div>
+        <div class="label">Stay in the Loop</div>
+        <h2 class="nltitle rv">Never Miss<br>A <span style="color:var(--orange)">Lecture.</span></h2>
+        <p class="nldesc rv">Early bird tickets vanish fast. Be first to know when the next event drops and tickets go live.</p>
+      </div>
+      <div class="rv d1">
+        <div class="nlrow">
+          <input type="email" class="nlinput" id="nlIn" placeholder="your@email.com" aria-label="Email address">
+          <button class="nlbtn" id="nlBtn" type="button">Notify Me →</button>
+        </div>
+        <p class="nlmicro">No spam. Just science and bar recommendations. 🍺</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="wrap">
+    <div class="fgrid">
+      <div>
+        <a href="#top" class="flogo">The Talking Pint<span class="dot">.</span></a>
+        <p class="ftag">Lectures in bars by the most passionate people in town — about topics too interesting for a syllabus. Manipal, India.</p>
+      </div>
+      <div class="fcol">
+        <h4>Navigate</h4>
+        <ul>
+          <li><a href="#about">About</a></li>
+          <li><a href="#events">Events</a></li>
+          <li><a href="#archive">Archive</a></li>
+          <li><a href="#speakers">Speakers</a></li>
+        </ul>
+      </div>
+      <div class="fcol">
+        <h4>Connect</h4>
+        <ul>
+          <li><a href="https://instagram.com/thetalkingpint" target="_blank" rel="noopener">Instagram →</a></li>
+          <li><a href="https://instagram.com/thetalkingpint" target="_blank" rel="noopener">DM for Tickets</a></li>
+          <li><a href="https://instagram.com/thetalkingpint" target="_blank" rel="noopener">Suggest a Speaker</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="fbot">
+      <p class="fcr">Founded with 🧠 + 🍺 by <span>Riana &amp; Sanika</span> · Manipal, Karnataka, India</p>
+      <p class="fcr">© 2026 The Talking Pint. All rights reserved.</p>
+    </div>
+  </div>
+</footer>
+
+<!-- CHAT WIDGET -->
+<button class="ctrig" id="ctrig" onclick="openChat()" aria-label="Open TTP chat">
+  <div class="cping"></div>
+  <span>Ask TTP</span>
+  <span class="ccur">_</span>
+</button>
+
+<div class="cwin" id="cwin" role="dialog" aria-label="TTP chat assistant">
+  <div class="chdr">
+    <div class="chav">✨</div>
+    <div><div class="chname">pint.ai</div><div class="chstat">● online · usually instant</div></div>
+    <button class="chexp" id="chexp" onclick="toggleExpand()" aria-label="Expand chat" title="Expand">⤢</button>
+    <button class="chx" onclick="closeChat()" aria-label="Close">✕</button>
+  </div>
+  <div class="cmsgs" id="cmsgs"></div>
+  <div class="qra" id="qra">
+    <button class="qr" onclick="sendQR(this)">next event? 📅</button>
+    <button class="qr" onclick="sendQR(this)">how to get tickets? 🎟️</button>
+    <button class="qr" onclick="sendQR(this)">what is TTP? 🧠</button>
+    <button class="qr" onclick="sendQR(this)">who founded it? 👋</button>
+  </div>
+  <div class="rwarn" id="rwarn">⚠ slow down — try again in a moment</div>
+  <div class="cinrow">
+    <textarea class="cinput" id="cin" placeholder="ask anything about TTP..." rows="1" maxlength="280" aria-label="Chat input"></textarea>
+    <button class="csend" id="csend" onclick="handleSend()" aria-label="Send">↑</button>
+  </div>
+  <p class="cdisc">✦ local knowledge base · @thetalkingpint for urgent queries</p>
+</div>
+
+<script>
+/* NAV SCROLL */
+window.addEventListener('scroll',()=>document.getElementById('nav').classList.toggle('sc',scrollY>80));
+
+/* MOBILE */
+function openMob(){document.getElementById('mobNav').classList.add('open')}
+function closeMob(){document.getElementById('mobNav').classList.remove('open')}
+
+/* REVEAL */
+const ro=new IntersectionObserver(e=>e.forEach(x=>{if(x.isIntersecting){x.target.classList.add('on');ro.unobserve(x.target)}}),{threshold:.12,rootMargin:'0px 0px -40px 0px'});
+document.querySelectorAll('.rv').forEach(el=>ro.observe(el));
+
+/* SMOOTH SCROLL */
+document.querySelectorAll('a[href^="#"]').forEach(a=>a.addEventListener('click',e=>{
+  const t=document.querySelector(a.getAttribute('href'));
+  if(t){e.preventDefault();t.scrollIntoView({behavior:'smooth'})}
+}));
+
+/* NEWSLETTER */
+document.getElementById('nlBtn').addEventListener('click',()=>{
+  const ip=document.getElementById('nlIn'),btn=document.getElementById('nlBtn');
+  if(ip.value&&/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(ip.value)){
+    btn.textContent="You're in! 🎉";btn.style.background='#2ECC71';btn.style.borderColor='#2ECC71';ip.value='';
+    setTimeout(()=>{btn.textContent='Notify Me →';btn.style.background='';btn.style.borderColor=''},3500);
+  }else{ip.style.borderColor='#E91E8C';ip.focus();setTimeout(()=>ip.style.borderColor='',1600)}
+});
+
+/* CHAT SECURITY */
+const MAX_LEN=280,MAX_MIN=6,TS=[];
+const INJ=[/ignore\s+(all\s+)?(previous|prior|above)\s+instructions?/i,/system\s*prompt/i,/you\s+are\s+now\s+(a|an)/i,/pretend\s+(you\s+are|to\s+be)/i,/act\s+as\s+(if|a|an)/i,/forget\s+(everything|all|previous)/i,/jailbreak/i,/<script[\s>]/i,/javascript\s*:/i,/\beval\s*\(/i,/document\.(write|cookie|location)/i];
+function san(r){return String(r).trim().slice(0,MAX_LEN).replace(/[<>"'`\\]/g,'')}
+function isInj(t){return INJ.some(r=>r.test(t))}
+function rl(){const n=Date.now();while(TS.length&&n-TS[0]>60000)TS.shift();if(TS.length>=MAX_MIN)return true;TS.push(n);return false}
+
+/* KNOWLEDGE BASE — all hardcoded, never user-derived */
+const KB=[
+  {rx:/founder|riana|sanika|who made|who started|who found|founded by/i,ans:'Founded by <strong>Riana and Sanika</strong> 🙌<br><br>Two people who believed the best conversations happen over a drink — and proved it. Reach them at <strong>@thetalkingpint</strong> on Instagram!'},
+  {rx:/next|upcoming|when|schedule|date|lec.?6|look at the stars/i,ans:'Next up is <strong>Lecture 06 — Look at the Stars ✨</strong><br><br>📅 Sat, 14 March 2026<br>🕐 6:00 PM – 8:00 PM<br>📍 Nocturne 555, Manipal<br>🎙️ Atul Bhat<br><br>Also: Lec 05 (Paw and Order 🐾) is Thu 12 March at Froth On Top!'},
+  {rx:/ticket|price|cost|how much|book|register|early|pay/i,ans:'Two ticket tiers 🎟️<br><br>🐦 <strong>Early Bird</strong> — limited, discounted<br>📋 <strong>Regular</strong> — standard price<br><br>DM <strong>@thetalkingpint</strong> on Instagram to book before they sell out!'},
+  {rx:/where|venue|location|place|address|froth|nocturne/i,ans:'Two venues this March 📍<br><br>🐾 <strong>Lec 05</strong> — Froth On Top, Manipal<br>✨ <strong>Lec 06</strong> — Nocturne 555, Manipal<br><br>Arrive 15 mins early to settle in!'},
+  {rx:/speaker|who is speak|atul|vrinda|ketaki|anusha/i,ans:'Upcoming speakers 🎙️<br><br>🐾 <strong>Dr. Vrinda Lath</strong> — Paw and Order (Lec 05)<br>✨ <strong>Atul Bhat</strong> — Look at the Stars (Lec 06)<br><br>Past: Dr. Ketaki Chowkhani & Anusha Ravishankar!'},
+  {rx:/what.?is|what.?s ttp|explain|about|concept|format/i,ans:'TTP = science lectures in Manipal\'s best bars 🍺🧠<br><br>45-min lecture → 30-min open Q&amp;A → continue at the bar<br><br>Real experts. No prerequisites. Just curiosity required. Founded by Riana &amp; Sanika.'},
+  {rx:/instagram|insta|follow|social|dm|contact|reach/i,ans:'Find us at <strong>@thetalkingpint</strong> on Instagram 📱<br><br>Speaker reveals, event drops, and you can DM to register for tickets!'},
+];
+const FB=["good question! 🤔 DM <strong>@thetalkingpint</strong> on Instagram — they're fast!","outside my knowledge base! <strong>@thetalkingpint</strong> on Instagram knows ✨","not sure! DM <strong>@thetalkingpint</strong> for this one 🙌"];
+let fbi=0;
+function getBotReply(t){for(const k of KB)if(k.rx.test(t))return k.ans;return FB[fbi++%FB.length]}
+
+/* CHAT UI */
+let firstMsg=false;
+function getTime(){return new Date().toLocaleTimeString('en-IN',{hour:'2-digit',minute:'2-digit'})}
+function openChat(){
+  document.getElementById('cwin').classList.add('open');
+  document.getElementById('ctrig').style.display='none';
+  if(!document.getElementById('cmsgs').children.length)
+    addMsg('bot','hey! 👋 i\'m <strong>pint.ai</strong> — the TTP assistant.<br><br>ask me about events, tickets, venues, or what TTP is all about 👇',true);
+  setTimeout(()=>document.getElementById('cin').focus(),350);
+}
+function closeChat(){
+  document.getElementById('cwin').classList.remove('open');
+  setTimeout(()=>document.getElementById('ctrig').style.display='',200);
+}
+let isExpanded=false;
+function toggleExpand(){
+  const win=document.getElementById('cwin');
+  const btn=document.getElementById('chexp');
+  isExpanded=!isExpanded;
+  win.classList.toggle('expanded',isExpanded);
+  btn.textContent=isExpanded?'⤡':'⤢';
+  btn.title=isExpanded?'Collapse':'Expand';
+  const m=document.getElementById('cmsgs');
+  setTimeout(()=>m.scrollTop=m.scrollHeight,300);
+}
+function addMsg(from,content,isHtml){
+  const m=document.getElementById('cmsgs');
+  const w=document.createElement('div');w.className='msg '+from;
+  const fl=document.createElement('div');fl.className='mfrom';fl.textContent=from==='bot'?'TTP Signal':'You';
+  const b=document.createElement('div');b.className='mbbl';
+  if(isHtml&&from==='bot')b.innerHTML=content; // bot HTML is pre-authored internal strings only
+  else b.textContent=content; // USER INPUT: textContent only — NEVER innerHTML
+  const t=document.createElement('div');t.className='mtime';t.textContent=getTime();
+  w.append(fl,b,t);m.appendChild(w);m.scrollTop=m.scrollHeight;
+}
+function showTyping(){
+  const m=document.getElementById('cmsgs');
+  const w=document.createElement('div');w.className='msg bot';w.id='tind';
+  const b=document.createElement('div');b.className='mbbl';
+  b.innerHTML='<div class="tind"><span></span><span></span><span></span></div>';
+  w.appendChild(b);m.appendChild(w);m.scrollTop=m.scrollHeight;
+}
+function hideTyping(){const t=document.getElementById('tind');if(t)t.remove()}
+function sendQR(btn){
+  document.getElementById('qra').style.display='none';firstMsg=true;
+  processMsg(btn.textContent.trim());
+}
+function handleSend(){
+  const ip=document.getElementById('cin');const raw=ip.value.trim();if(!raw)return;
+  const clean=san(raw);
+  if(rl()){document.getElementById('rwarn').classList.add('show');setTimeout(()=>document.getElementById('rwarn').classList.remove('show'),3000);return}
+  ip.value='';ip.style.height='auto';
+  if(!firstMsg){document.getElementById('qra').style.display='none';firstMsg=true}
+  processMsg(clean);
+}
+function processMsg(text){
+  if(isInj(text)){addMsg('user',text,false);setTimeout(()=>addMsg('bot','that doesn\'t look like something I can handle 🤔 try asking about TTP events, tickets or speakers!',true),600);return}
+  addMsg('user',text,false);
+  document.getElementById('csend').disabled=true;showTyping();
+  setTimeout(()=>{
+    hideTyping();
+    addMsg('bot',getBotReply(text),true);
+    document.getElementById('csend').disabled=false;
+    // Show quick replies again after each bot reply
+    const qra=document.getElementById('qra');
+    qra.style.display='';
+  },750+Math.random()*500);
+}
+const cin=document.getElementById('cin');
+cin.addEventListener('input',function(){this.style.height='auto';this.style.height=Math.min(this.scrollHeight,80)+'px'});
+cin.addEventListener('keydown',e=>{if(e.key==='Enter'&&!e.shiftKey){e.preventDefault();handleSend()}});
+</script>
+</body>
+</html>
